@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "mode": "ADOPT",
+  "project": {
+    "name": "demo",
+    "purpose": "Throwaway project used by the FES quickstart."
+  },
+  "answers": {
+    "P1": {
+      "origin": "escolha do responsável",
+      "choice": "repositório"
+    },
+    "P2": {
+      "origin": "escolha do responsável",
+      "choice": "somente preferências pessoais"
+    },
+    "P3": {
+      "origin": "escolha do responsável",
+      "choice": "nenhuma fonte externa"
+    },
+    "P4": {
+      "origin": "escolha do responsável",
+      "choice": "responsável"
+    },
+    "P5": {
+      "origin": "escolha do responsável",
+      "choice": "nenhuma além de segredos"
+    },
+    "P6": {
+      "origin": "escolha do responsável",
+      "choice": [
+        "Claude Code"
+      ]
+    }
+  },
+  "approval": {
+    "statement": "aprovo o plano",
+    "critical": [
+      "P2",
+      "P3"
+    ],
+    "source": "registro do responsável",
+    "ref": "examples/quickstart.sh"
+  }
+}

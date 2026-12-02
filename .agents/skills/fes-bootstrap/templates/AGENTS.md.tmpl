@@ -1,0 +1,28 @@
+# AGENTS.md — $name
+
+$purpose
+
+Ponto de entrada neutro para qualquer agente ou pessoa. $origin_line
+
+## Ordem de leitura
+
+1. Este arquivo.
+2. $state_step
+$decisions_step
+Não leia tudo: siga IDs e links até ter contexto suficiente.
+
+## Fontes de verdade
+
+Em conflito, nesta ordem: código, testes e execução real → decisões vigentes →
+$state_code → demais documentos → inferência. Contradição relevante é
+registrada, não resolvida em silêncio.
+
+## Memória do projeto
+
+$rules
+
+## Não fazer sem autorização explícita
+
+- Commit, push ou alteração de configuração global.
+- Instalar ferramentas ou adicionar dependências.
+- Alterar decisão aceita; registre nova decisão que a substitua.

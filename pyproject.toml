@@ -1,0 +1,39 @@
+[project]
+name = "fes"
+version = "0.1.0a0"
+description = "FES (Flokin Engineering System): evidence-based project memory and continuity for agent-driven software projects"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Sérgio Cardoso" }]
+requires-python = ">=3.14"
+
+[project.urls]
+Homepage = "https://sergiocardoso.dev"
+
+[dependency-groups]
+runtime = ["PyYAML>=6.0,<7"]
+dev = [{ include-group = "runtime" }, "pytest==9.2.0", "ruff==0.17.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [
+    ".agents/skills/fes-doctor",
+    ".agents/skills/fes-return",
+    ".agents/skills/fes-progress",
+    ".agents/skills/fes-bootstrap",
+]
+
+[tool.ruff]
+line-length = 100
+src = [
+    ".agents/skills/fes-doctor",
+    ".agents/skills/fes-return",
+    ".agents/skills/fes-progress",
+    ".agents/skills/fes-bootstrap",
+    "tests",
+]
+include = ["*.py", "*.pyi", "**/pyproject.toml"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
