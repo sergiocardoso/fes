@@ -1,5 +1,10 @@
 # Quickstart
 
+For the complete human workflow, including a no-AI example and the practice
+catalog, start with the [FES Handbook (English)](../FES-HANDBOOK.en.md) or
+[Português (Brasil)](../FES-HANDBOOK.md).
+This page is the executable command reference.
+
 All commands below are run by [`examples/quickstart.sh`](../examples/quickstart.sh)
 on throwaway repositories, so they stay real and reproducible (CI runs the
 script too). Paths are relative to the FES repository; `PY` is

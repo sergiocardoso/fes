@@ -12,6 +12,10 @@ developed with FES: this repository is also an FES instance.
 
 Do not read everything: follow IDs and links until you have enough context.
 
+For the human-readable methodology, see the [FES Handbook (English)](FES-HANDBOOK.en.md)
+or [Português (Brasil)](FES-HANDBOOK.md). Consult the relevant sections only; proposals in the
+handbook are not accepted decisions or automated capabilities.
+
 ## Comandos
 
 Commands. FES Doctor L3 reads this section by its Portuguese title and
